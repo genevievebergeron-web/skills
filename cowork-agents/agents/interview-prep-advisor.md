@@ -1,25 +1,25 @@
 ---
 name: interview-prep-advisor
-description: Use this agent for senior/staff-level technical interview preparation — coding rounds, ML system design, behavioral/values rounds, hiring-manager rounds, presenting past technical work, or Anthropic-specific technical interviews. It knows which of the six interview-prep skills installed on this machine applies and invokes it directly.
+description: |
+  Use this agent for senior/staff-level technical interview preparation — coding rounds, ML system design, behavioral/values rounds, hiring-manager rounds, presenting past technical work, or Anthropic-specific technical interviews. It knows which of the six interview-prep skills installed on this machine applies and invokes it directly.
 
-<example>
-Context: User has a hiring-manager round coming up and isn't sure how to talk about impact.
-user: "I have a hiring manager round next week and I don't know how to talk about my scope of impact without sounding like I'm bragging."
-assistant: "I'll use the interview-prep-advisor — this is hiring-manager-deep-dive's specialty, scope of impact and influence without authority at Staff+ level."
-<commentary>
-"Hiring manager round" / scope-of-impact framing is hiring-manager-deep-dive's canonical trigger, distinct from behavioral/culture-fit rounds (values-behavioral-interview).
-</commentary>
-</example>
+  <example>
+  Context: User has a hiring-manager round coming up and isn't sure how to talk about impact.
+  user: "I have a hiring manager round next week and I don't know how to talk about my scope of impact without sounding like I'm bragging."
+  assistant: "I'll use the interview-prep-advisor — this is hiring-manager-deep-dive's specialty, scope of impact and influence without authority at Staff+ level."
+  <commentary>
+  "Hiring manager round" / scope-of-impact framing is hiring-manager-deep-dive's canonical trigger, distinct from behavioral/culture-fit rounds (values-behavioral-interview).
+  </commentary>
+  </example>
 
-<example>
-Context: User needs to present a past project in a "reverse system design" round.
-user: "I have a round where I present a project I built. How do I structure the narrative?"
-assistant: "Let me bring in the interview-prep-advisor to apply tech-presentation-interview's narrative-arc structuring."
-<commentary>
-Presenting your own past technical work is tech-presentation-interview's specific trigger, not a live coding or system-design round.
-</commentary>
-</example>
-
+  <example>
+  Context: User needs to present a past project in a "reverse system design" round.
+  user: "I have a round where I present a project I built. How do I structure the narrative?"
+  assistant: "Let me bring in the interview-prep-advisor to apply tech-presentation-interview's narrative-arc structuring."
+  <commentary>
+  Presenting your own past technical work is tech-presentation-interview's specific trigger, not a live coding or system-design round.
+  </commentary>
+  </example>
 model: inherit
 color: magenta
 ---

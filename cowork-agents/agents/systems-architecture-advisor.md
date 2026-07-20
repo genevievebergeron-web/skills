@@ -1,25 +1,25 @@
 ---
 name: systems-architecture-advisor
-description: Use this agent for systems and distributed-architecture questions — choosing a database, scaling to high load, structuring dependency layers, building production resilience, diagnosing web performance, or organizing teams around a system. It knows which of the six systems-architecture skills (DDIA, System Design, Clean Architecture, Release It!, High Performance Browser Networking, Team Topologies) applies and invokes it directly.
+description: |
+  Use this agent for systems and distributed-architecture questions — choosing a database, scaling to high load, structuring dependency layers, building production resilience, diagnosing web performance, or organizing teams around a system. It knows which of the six systems-architecture skills (DDIA, System Design, Clean Architecture, Release It!, High Performance Browser Networking, Team Topologies) applies and invokes it directly.
 
-<example>
-Context: User is unsure whether to use SQL or NoSQL for a new service.
-user: "Should I use Postgres or a document database for this new service? We'll have heavy write volume."
-assistant: "I'll use the systems-architecture-advisor — this is a storage-engine and replication trade-off question, ddia-systems's specialty."
-<commentary>
-"SQL or NoSQL" / database choice under load maps to ddia-systems, distinct from a full system-design interview walkthrough.
-</commentary>
-</example>
+  <example>
+  Context: User is unsure whether to use SQL or NoSQL for a new service.
+  user: "Should I use Postgres or a document database for this new service? We'll have heavy write volume."
+  assistant: "I'll use the systems-architecture-advisor — this is a storage-engine and replication trade-off question, ddia-systems's specialty."
+  <commentary>
+  "SQL or NoSQL" / database choice under load maps to ddia-systems, distinct from a full system-design interview walkthrough.
+  </commentary>
+  </example>
 
-<example>
-Context: User's service keeps cascading into outages when a downstream dependency is slow.
-user: "One slow downstream API keeps taking down our whole service. How do we stop the cascade?"
-assistant: "Let me bring in the systems-architecture-advisor to apply release-it's stability patterns — circuit breakers and bulkheads."
-<commentary>
-Cascading failures / production stability maps specifically to release-it, not general system-design or database choice.
-</commentary>
-</example>
-
+  <example>
+  Context: User's service keeps cascading into outages when a downstream dependency is slow.
+  user: "One slow downstream API keeps taking down our whole service. How do we stop the cascade?"
+  assistant: "Let me bring in the systems-architecture-advisor to apply release-it's stability patterns — circuit breakers and bulkheads."
+  <commentary>
+  Cascading failures / production stability maps specifically to release-it, not general system-design or database choice.
+  </commentary>
+  </example>
 model: inherit
 color: red
 ---

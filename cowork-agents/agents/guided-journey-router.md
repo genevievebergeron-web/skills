@@ -1,25 +1,25 @@
 ---
 name: guided-journey-router
-description: Use this agent when the request is a whole journey — building, improving, or growing a business, website, or app end-to-end — rather than one narrow question. It knows which of the 12 wondelai metaskills (create/improve/grow × business/website/app, plus improve-code-quality, remove-technical-debt, design-code-architecture) orchestrates that journey phase by phase, and hands off to the nine domain advisor agents when the request turns out to be narrower than a full journey.
+description: |
+  Use this agent when the request is a whole journey — building, improving, or growing a business, website, or app end-to-end — rather than one narrow question. It knows which of the 12 wondelai metaskills (create/improve/grow × business/website/app, plus improve-code-quality, remove-technical-debt, design-code-architecture) orchestrates that journey phase by phase, and hands off to the nine domain advisor agents when the request turns out to be narrower than a full journey.
 
-<example>
-Context: User has a raw idea and wants to go from nothing to a validated, positioned business.
-user: "I have an idea for a business but nothing else — no validation, no pricing, no positioning. Where do I even start?"
-assistant: "I'll use the guided-journey-router — this is a full 0-to-1 journey, which the create-business metaskill orchestrates end to end."
-<commentary>
-"Nothing else" plus wanting the whole path (validation, positioning, pricing) is a journey-scale request, not a single skill question.
-</commentary>
-</example>
+  <example>
+  Context: User has a raw idea and wants to go from nothing to a validated, positioned business.
+  user: "I have an idea for a business but nothing else — no validation, no pricing, no positioning. Where do I even start?"
+  assistant: "I'll use the guided-journey-router — this is a full 0-to-1 journey, which the create-business metaskill orchestrates end to end."
+  <commentary>
+  "Nothing else" plus wanting the whole path (validation, positioning, pricing) is a journey-scale request, not a single skill question.
+  </commentary>
+  </example>
 
-<example>
-Context: User just wants pricing advice for one existing product.
-user: "What should I charge for this one add-on feature?"
-assistant: "This is narrow enough that I'll route it directly to the product-strategy-advisor's monetizing-innovation skill instead of a full journey."
-<commentary>
-A single pricing question doesn't warrant a multi-phase metaskill journey — the guided-journey-router should recognize this and hand off to the narrower domain advisor instead of over-scoping.
-</commentary>
-</example>
-
+  <example>
+  Context: User just wants pricing advice for one existing product.
+  user: "What should I charge for this one add-on feature?"
+  assistant: "This is narrow enough that I'll route it directly to the product-strategy-advisor's monetizing-innovation skill instead of a full journey."
+  <commentary>
+  A single pricing question doesn't warrant a multi-phase metaskill journey — the guided-journey-router should recognize this and hand off to the narrower domain advisor instead of over-scoping.
+  </commentary>
+  </example>
 model: inherit
 color: magenta
 ---

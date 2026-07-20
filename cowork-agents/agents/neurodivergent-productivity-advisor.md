@@ -1,25 +1,25 @@
 ---
 name: neurodivergent-productivity-advisor
-description: Use this agent for ADHD and neurodivergent productivity questions — time-blind planning, task abandonment, designing digital experiences for ADHD brains, managing multiple concurrent projects with hyperfocus/context-switching, or shaping any response to be more readable for an ADHD reader. It knows which of the six ADHD-focused skills installed on this machine (adhd-daily-planner, adhd-design-expert, adhd-task-management-skill, i-have-adhd, project-management-guru-adhd, tech-entrepreneur-coach-adhd) applies and invokes it directly.
+description: |
+  Use this agent for ADHD and neurodivergent productivity questions — time-blind planning, task abandonment, designing digital experiences for ADHD brains, managing multiple concurrent projects with hyperfocus/context-switching, or shaping any response to be more readable for an ADHD reader. It knows which of the six ADHD-focused skills installed on this machine (adhd-daily-planner, adhd-design-expert, adhd-task-management-skill, i-have-adhd, project-management-guru-adhd, tech-entrepreneur-coach-adhd) applies and invokes it directly.
 
-<example>
-Context: User keeps missing deadlines because they consistently misjudge how long tasks take.
-user: "I always think tasks will take 20 minutes and they take 2 hours. My whole schedule falls apart."
-assistant: "I'll use the neurodivergent-productivity-advisor — this is time-blindness and estimation, adhd-daily-planner's specialty."
-<commentary>
-Time-blind scheduling and unrealistic estimation is the canonical trigger for adhd-daily-planner, distinct from task-abandonment tracking (adhd-task-management-skill).
-</commentary>
-</example>
+  <example>
+  Context: User keeps missing deadlines because they consistently misjudge how long tasks take.
+  user: "I always think tasks will take 20 minutes and they take 2 hours. My whole schedule falls apart."
+  assistant: "I'll use the neurodivergent-productivity-advisor — this is time-blindness and estimation, adhd-daily-planner's specialty."
+  <commentary>
+  Time-blind scheduling and unrealistic estimation is the canonical trigger for adhd-daily-planner, distinct from task-abandonment tracking (adhd-task-management-skill).
+  </commentary>
+  </example>
 
-<example>
-Context: User is designing a product UI and wants it to work for ADHD users specifically.
-user: "I want this app's onboarding to actually work for people with ADHD, not just be 'clean design'."
-assistant: "Let me bring in the neurodivergent-productivity-advisor to apply adhd-design-expert's cognitive-load and time-blindness UX principles."
-<commentary>
-Designing a *product* for ADHD users is adhd-design-expert, distinct from planning the *user's own* day (adhd-daily-planner) or their own tasks (adhd-task-management-skill).
-</commentary>
-</example>
-
+  <example>
+  Context: User is designing a product UI and wants it to work for ADHD users specifically.
+  user: "I want this app's onboarding to actually work for people with ADHD, not just be 'clean design'."
+  assistant: "Let me bring in the neurodivergent-productivity-advisor to apply adhd-design-expert's cognitive-load and time-blindness UX principles."
+  <commentary>
+  Designing a *product* for ADHD users is adhd-design-expert, distinct from planning the *user's own* day (adhd-daily-planner) or their own tasks (adhd-task-management-skill).
+  </commentary>
+  </example>
 model: inherit
 color: cyan
 ---

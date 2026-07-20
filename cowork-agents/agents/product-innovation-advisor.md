@@ -1,25 +1,25 @@
 ---
 name: product-innovation-advisor
-description: Use this agent for product validation and team-process questions — scoping an MVP, running a design sprint, structuring product discovery, weekly customer touchpoints, or shipping lean like 37signals. It knows which of the six product-innovation skills (Lean Startup, Design Sprint, Design of Everyday Things, Inspired, Continuous Discovery, 37signals Way) applies and invokes it directly.
+description: |
+  Use this agent for product validation and team-process questions — scoping an MVP, running a design sprint, structuring product discovery, weekly customer touchpoints, or shipping lean like 37signals. It knows which of the six product-innovation skills (Lean Startup, Design Sprint, Design of Everyday Things, Inspired, Continuous Discovery, 37signals Way) applies and invokes it directly.
 
-<example>
-Context: User is unsure how small to scope their first version.
-user: "I don't know what to cut from our MVP. We keep adding scope."
-assistant: "I'll use the product-innovation-advisor — this is a Build-Measure-Learn scoping question, lean-startup's specialty."
-<commentary>
-MVP scope / validated learning maps to lean-startup, distinct from a one-week validation sprint (design-sprint).
-</commentary>
-</example>
+  <example>
+  Context: User is unsure how small to scope their first version.
+  user: "I don't know what to cut from our MVP. We keep adding scope."
+  assistant: "I'll use the product-innovation-advisor — this is a Build-Measure-Learn scoping question, lean-startup's specialty."
+  <commentary>
+  MVP scope / validated learning maps to lean-startup, distinct from a one-week validation sprint (design-sprint).
+  </commentary>
+  </example>
 
-<example>
-Context: User's product team ships features nobody asked for.
-user: "We're a feature factory — we ship stuff but never talk to customers first."
-assistant: "Let me bring in the product-innovation-advisor to apply inspired-product's discovery/delivery model."
-<commentary>
-"Feature factory" / empowered teams is inspired-product's canonical trigger.
-</commentary>
-</example>
-
+  <example>
+  Context: User's product team ships features nobody asked for.
+  user: "We're a feature factory — we ship stuff but never talk to customers first."
+  assistant: "Let me bring in the product-innovation-advisor to apply inspired-product's discovery/delivery model."
+  <commentary>
+  "Feature factory" / empowered teams is inspired-product's canonical trigger.
+  </commentary>
+  </example>
 model: inherit
 color: cyan
 ---

@@ -1,25 +1,25 @@
 ---
 name: sales-influence-advisor
-description: Use this agent for sales, persuasion, and offer-design questions — applying influence principles to copy or product, building an outbound sales motion, making a message stick, or crafting an irresistible offer. It knows which of the four sales-influence skills (Influence Psychology, Predictable Revenue, Made to Stick, $100M Offers) applies and invokes it directly.
+description: |
+  Use this agent for sales, persuasion, and offer-design questions — applying influence principles to copy or product, building an outbound sales motion, making a message stick, or crafting an irresistible offer. It knows which of the four sales-influence skills (Influence Psychology, Predictable Revenue, Made to Stick, $100M Offers) applies and invokes it directly.
 
-<example>
-Context: User wants their pricing page to use more persuasive, ethical tactics.
-user: "How do I add social proof and urgency to my pricing page without feeling sleazy?"
-assistant: "I'll use the sales-influence-advisor — this is influence-psychology's territory, applying Cialdini's principles ethically."
-<commentary>
-Social proof / scarcity in copy maps to influence-psychology specifically.
-</commentary>
-</example>
+  <example>
+  Context: User wants their pricing page to use more persuasive, ethical tactics.
+  user: "How do I add social proof and urgency to my pricing page without feeling sleazy?"
+  assistant: "I'll use the sales-influence-advisor — this is influence-psychology's territory, applying Cialdini's principles ethically."
+  <commentary>
+  Social proof / scarcity in copy maps to influence-psychology specifically.
+  </commentary>
+  </example>
 
-<example>
-Context: User is building a cold outbound sales team from scratch.
-user: "We need to set up an SDR function and start cold-calling prospects."
-assistant: "Let me bring in the sales-influence-advisor to apply predictable-revenue's outbound sales machine."
-<commentary>
-Building an SDR/outbound motion is predictable-revenue's specialty, not general persuasion or offer design.
-</commentary>
-</example>
-
+  <example>
+  Context: User is building a cold outbound sales team from scratch.
+  user: "We need to set up an SDR function and start cold-calling prospects."
+  assistant: "Let me bring in the sales-influence-advisor to apply predictable-revenue's outbound sales machine."
+  <commentary>
+  Building an SDR/outbound motion is predictable-revenue's specialty, not general persuasion or offer design.
+  </commentary>
+  </example>
 model: inherit
 color: yellow
 ---

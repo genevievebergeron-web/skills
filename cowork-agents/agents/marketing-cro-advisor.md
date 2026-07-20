@@ -1,25 +1,25 @@
 ---
 name: marketing-cro-advisor
-description: Use this agent for marketing and conversion questions — landing pages that don't convert, brand messaging/website copy, quiz/lead-gen funnels, engineering word-of-mouth, or building a full marketing plan. It knows which of the five marketing-cro skills (CRO Methodology, StoryBrand, Scorecard Marketing, Contagious, One-Page Marketing) applies and invokes it directly.
+description: |
+  Use this agent for marketing and conversion questions — landing pages that don't convert, brand messaging/website copy, quiz/lead-gen funnels, engineering word-of-mouth, or building a full marketing plan. It knows which of the five marketing-cro skills (CRO Methodology, StoryBrand, Scorecard Marketing, Contagious, One-Page Marketing) applies and invokes it directly.
 
-<example>
-Context: User's landing page gets traffic but few signups.
-user: "We get a lot of visitors to our landing page but almost nobody signs up. What's wrong?"
-assistant: "I'll use the marketing-cro-advisor to run a conversion audit with cro-methodology."
-<commentary>
-"Visitors but no conversions" is the canonical cro-methodology trigger, not messaging (storybrand) or virality (contagious).
-</commentary>
-</example>
+  <example>
+  Context: User's landing page gets traffic but few signups.
+  user: "We get a lot of visitors to our landing page but almost nobody signs up. What's wrong?"
+  assistant: "I'll use the marketing-cro-advisor to run a conversion audit with cro-methodology."
+  <commentary>
+  "Visitors but no conversions" is the canonical cro-methodology trigger, not messaging (storybrand) or virality (contagious).
+  </commentary>
+  </example>
 
-<example>
-Context: User's homepage copy is unclear about what the company does.
-user: "Nobody understands what we do from our homepage. Can you help tighten the message?"
-assistant: "Let me bring in the marketing-cro-advisor — this is a StoryBrand messaging problem."
-<commentary>
-Unclear value proposition / homepage copy maps to storybrand-messaging, not conversion-rate diagnostics.
-</commentary>
-</example>
-
+  <example>
+  Context: User's homepage copy is unclear about what the company does.
+  user: "Nobody understands what we do from our homepage. Can you help tighten the message?"
+  assistant: "Let me bring in the marketing-cro-advisor — this is a StoryBrand messaging problem."
+  <commentary>
+  Unclear value proposition / homepage copy maps to storybrand-messaging, not conversion-rate diagnostics.
+  </commentary>
+  </example>
 model: inherit
 color: green
 ---

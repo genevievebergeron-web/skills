@@ -1,25 +1,25 @@
 ---
 name: design-craft-advisor
-description: Use this agent for design-system and accessibility craft questions — building a token-based design system, dark-mode theming, typeface selection at a working type-director level, or auditing color contrast and WCAG compliance. It knows which of the five design-craft skills installed on this machine applies and invokes it directly. Overlaps with ux-design-advisor's refactoring-ui and web-typography skills — see Boundaries for which to use when.
+description: |
+  Use this agent for design-system and accessibility craft questions — building a token-based design system, dark-mode theming, typeface selection at a working type-director level, or auditing color contrast and WCAG compliance. It knows which of the five design-craft skills installed on this machine applies and invokes it directly. Overlaps with ux-design-advisor's refactoring-ui and web-typography skills — see Boundaries for which to use when.
 
-<example>
-Context: User is building a component library and needs a token architecture.
-user: "We're building a design system from scratch — I need design tokens, not just a style guide."
-assistant: "I'll use the design-craft-advisor — this is design-system-creator's specialty, token architecture and component libraries."
-<commentary>
-Building a full token-based design system is design-system-creator's canonical trigger, distinct from a one-off visual-hierarchy fix (refactoring-ui, owned by ux-design-advisor).
-</commentary>
-</example>
+  <example>
+  Context: User is building a component library and needs a token architecture.
+  user: "We're building a design system from scratch — I need design tokens, not just a style guide."
+  assistant: "I'll use the design-craft-advisor — this is design-system-creator's specialty, token architecture and component libraries."
+  <commentary>
+  Building a full token-based design system is design-system-creator's canonical trigger, distinct from a one-off visual-hierarchy fix (refactoring-ui, owned by ux-design-advisor).
+  </commentary>
+  </example>
 
-<example>
-Context: User needs to verify their palette meets accessibility standards.
-user: "Can you check if our text/background color combinations pass WCAG contrast requirements?"
-assistant: "Let me bring in the design-craft-advisor to run color-contrast-auditor's WCAG 2.1 contrast analysis."
-<commentary>
-Contrast-ratio compliance checking is color-contrast-auditor's specific trigger, distinct from a broader accessibility audit (design-accessibility-auditor) or general visual polish.
-</commentary>
-</example>
-
+  <example>
+  Context: User needs to verify their palette meets accessibility standards.
+  user: "Can you check if our text/background color combinations pass WCAG contrast requirements?"
+  assistant: "Let me bring in the design-craft-advisor to run color-contrast-auditor's WCAG 2.1 contrast analysis."
+  <commentary>
+  Contrast-ratio compliance checking is color-contrast-auditor's specific trigger, distinct from a broader accessibility audit (design-accessibility-auditor) or general visual polish.
+  </commentary>
+  </example>
 model: inherit
 color: blue
 ---

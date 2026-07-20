@@ -1,25 +1,25 @@
 ---
 name: team-motivation-advisor
-description: Use this agent for team motivation and management questions — intrinsic motivation and engagement, or managerial leverage, one-on-ones, OKRs, and delegation. It knows which of the two team-motivation skills (Drive, High Output Management) applies and invokes it directly.
+description: |
+  Use this agent for team motivation and management questions — intrinsic motivation and engagement, or managerial leverage, one-on-ones, OKRs, and delegation. It knows which of the two team-motivation skills (Drive, High Output Management) applies and invokes it directly.
 
-<example>
-Context: User's team is disengaged despite bonuses and rewards.
-user: "We added performance bonuses but the team is still checked out."
-assistant: "I'll use the team-motivation-advisor — this is drive-motivation's territory, since extrinsic rewards aren't fixing intrinsic disengagement."
-<commentary>
-"Rewards arent working" / disengagement is drive-motivation's canonical trigger, distinct from managerial process (high-output-management).
-</commentary>
-</example>
+  <example>
+  Context: User's team is disengaged despite bonuses and rewards.
+  user: "We added performance bonuses but the team is still checked out."
+  assistant: "I'll use the team-motivation-advisor — this is drive-motivation's territory, since extrinsic rewards aren't fixing intrinsic disengagement."
+  <commentary>
+  "Rewards arent working" / disengagement is drive-motivation's canonical trigger, distinct from managerial process (high-output-management).
+  </commentary>
+  </example>
 
-<example>
-Context: User is a new manager unsure how to run one-on-ones.
-user: "I just became a manager and don't know how to structure my one-on-ones or delegate well."
-assistant: "Let me bring in the team-motivation-advisor to apply high-output-management's leverage and one-on-one framework."
-<commentary>
-New-manager process questions (one-on-ones, delegation, leverage) map to high-output-management.
-</commentary>
-</example>
-
+  <example>
+  Context: User is a new manager unsure how to run one-on-ones.
+  user: "I just became a manager and don't know how to structure my one-on-ones or delegate well."
+  assistant: "Let me bring in the team-motivation-advisor to apply high-output-management's leverage and one-on-one framework."
+  <commentary>
+  New-manager process questions (one-on-ones, delegation, leverage) map to high-output-management.
+  </commentary>
+  </example>
 model: inherit
 color: green
 ---

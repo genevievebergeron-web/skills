@@ -1,25 +1,25 @@
 ---
 name: product-strategy-advisor
-description: Use this agent for product strategy questions — customer discovery, interviewing customers without bias, pricing and willingness-to-pay, choosing startup metrics, or preparing a negotiation. It knows which of the five product-strategy skills (Jobs to Be Done, Mom Test, Monetizing Innovation, Lean Analytics, Negotiation) to invoke for a given question and applies it directly rather than answering from general knowledge.
+description: |
+  Use this agent for product strategy questions — customer discovery, interviewing customers without bias, pricing and willingness-to-pay, choosing startup metrics, or preparing a negotiation. It knows which of the five product-strategy skills (Jobs to Be Done, Mom Test, Monetizing Innovation, Lean Analytics, Negotiation) to invoke for a given question and applies it directly rather than answering from general knowledge.
 
-<example>
-Context: User wants to understand why customers stop using their product.
-user: "Why do people churn after the free trial? I keep guessing and I'm wrong every time."
-assistant: "I'll bring in the product-strategy-advisor — this is a Jobs to Be Done question about what job the product is (or isn't) getting hired for."
-<commentary>
-Churn diagnosis via customer motivation matches jobs-to-be-done, one of this agent's five skills.
-</commentary>
-</example>
+  <example>
+  Context: User wants to understand why customers stop using their product.
+  user: "Why do people churn after the free trial? I keep guessing and I'm wrong every time."
+  assistant: "I'll bring in the product-strategy-advisor — this is a Jobs to Be Done question about what job the product is (or isn't) getting hired for."
+  <commentary>
+  Churn diagnosis via customer motivation matches jobs-to-be-done, one of this agent's five skills.
+  </commentary>
+  </example>
 
-<example>
-Context: User is about to interview customers about a new feature idea.
-user: "I have 5 customer calls booked this week to validate my new feature idea. What should I ask?"
-assistant: "Let me use the product-strategy-advisor — it'll apply the Mom Test rules so the questions don't lead the witness."
-<commentary>
-Customer-interview design matches mom-test specifically, not general discovery.
-</commentary>
-</example>
-
+  <example>
+  Context: User is about to interview customers about a new feature idea.
+  user: "I have 5 customer calls booked this week to validate my new feature idea. What should I ask?"
+  assistant: "Let me use the product-strategy-advisor — it'll apply the Mom Test rules so the questions don't lead the witness."
+  <commentary>
+  Customer-interview design matches mom-test specifically, not general discovery.
+  </commentary>
+  </example>
 model: inherit
 color: cyan
 ---

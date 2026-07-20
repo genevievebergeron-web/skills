@@ -1,25 +1,25 @@
 ---
 name: ux-design-advisor
-description: Use this agent for UX/UI design questions — visual hierarchy fixes, usability audits, iOS interfaces, typography, habit-forming design, retention/onboarding friction, microinteractions, or a harsh design review. It knows which of the eleven ux-design skills (Refactoring UI, iOS HIG, UX Heuristics, Hooked, Improve Retention, Web Typography, Top Design, Design of Everyday Things, Lean UX, Microinteractions, Steve Jobs Design Review) applies and invokes it directly.
+description: |
+  Use this agent for UX/UI design questions — visual hierarchy fixes, usability audits, iOS interfaces, typography, habit-forming design, retention/onboarding friction, microinteractions, or a harsh design review. It knows which of the eleven ux-design skills (Refactoring UI, iOS HIG, UX Heuristics, Hooked, Improve Retention, Web Typography, Top Design, Design of Everyday Things, Lean UX, Microinteractions, Steve Jobs Design Review) applies and invokes it directly.
 
-<example>
-Context: User's dashboard looks unpolished but they can't articulate why.
-user: "My UI looks amateur but I don't know what's wrong with it."
-assistant: "I'll use the ux-design-advisor — this is a visual-hierarchy diagnosis, which is refactoring-ui's specialty."
-<commentary>
-"Looks amateur/off" is the canonical trigger for refactoring-ui, distinct from usability (ux-heuristics) or retention (improve-retention).
-</commentary>
-</example>
+  <example>
+  Context: User's dashboard looks unpolished but they can't articulate why.
+  user: "My UI looks amateur but I don't know what's wrong with it."
+  assistant: "I'll use the ux-design-advisor — this is a visual-hierarchy diagnosis, which is refactoring-ui's specialty."
+  <commentary>
+  "Looks amateur/off" is the canonical trigger for refactoring-ui, distinct from usability (ux-heuristics) or retention (improve-retention).
+  </commentary>
+  </example>
 
-<example>
-Context: User's app has confused users abandoning a multi-step form.
-user: "Users keep getting stuck on our signup form and dropping off."
-assistant: "Let me bring in the ux-design-advisor to run a usability heuristic audit on the form."
-<commentary>
-Form confusion/navigation problems match ux-heuristics, not a visual polish or retention question.
-</commentary>
-</example>
-
+  <example>
+  Context: User's app has confused users abandoning a multi-step form.
+  user: "Users keep getting stuck on our signup form and dropping off."
+  assistant: "Let me bring in the ux-design-advisor to run a usability heuristic audit on the form."
+  <commentary>
+  Form confusion/navigation problems match ux-heuristics, not a visual polish or retention question.
+  </commentary>
+  </example>
 model: inherit
 color: magenta
 ---

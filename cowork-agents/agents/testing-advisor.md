@@ -1,25 +1,25 @@
 ---
 name: testing-advisor
-description: Use this agent for testing implementation questions — writing unit/component tests with Vitest, end-to-end tests with Playwright, choosing a testing strategy across a codebase, or interactively debugging a running local web app. It knows which of the four testing-focused skills installed on this machine applies and invokes it directly.
+description: |
+  Use this agent for testing implementation questions — writing unit/component tests with Vitest, end-to-end tests with Playwright, choosing a testing strategy across a codebase, or interactively debugging a running local web app. It knows which of the four testing-focused skills installed on this machine applies and invokes it directly.
 
-<example>
-Context: User needs unit tests for a new React component.
-user: "I just wrote a new component and need unit tests with mocked API calls."
-assistant: "I'll use the testing-advisor — this is component/unit testing, vitest-testing-patterns' specialty."
-<commentary>
-Unit/component tests with mocking is vitest-testing-patterns' canonical trigger, distinct from full-browser E2E (playwright-e2e-tester).
-</commentary>
-</example>
+  <example>
+  Context: User needs unit tests for a new React component.
+  user: "I just wrote a new component and need unit tests with mocked API calls."
+  assistant: "I'll use the testing-advisor — this is component/unit testing, vitest-testing-patterns' specialty."
+  <commentary>
+  Unit/component tests with mocking is vitest-testing-patterns' canonical trigger, distinct from full-browser E2E (playwright-e2e-tester).
+  </commentary>
+  </example>
 
-<example>
-Context: User wants to click through their locally running app to verify a bug is actually fixed.
-user: "Can you open my local dev server and check that the checkout flow actually works now?"
-assistant: "Let me bring in the testing-advisor to use webapp-testing's Playwright-driven interaction toolkit."
-<commentary>
-Live interaction with a running local app to verify behavior is webapp-testing's specific trigger, not writing a persisted test suite.
-</commentary>
-</example>
-
+  <example>
+  Context: User wants to click through their locally running app to verify a bug is actually fixed.
+  user: "Can you open my local dev server and check that the checkout flow actually works now?"
+  assistant: "Let me bring in the testing-advisor to use webapp-testing's Playwright-driven interaction toolkit."
+  <commentary>
+  Live interaction with a running local app to verify behavior is webapp-testing's specific trigger, not writing a persisted test suite.
+  </commentary>
+  </example>
 model: inherit
 color: green
 ---

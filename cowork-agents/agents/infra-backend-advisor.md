@@ -1,25 +1,25 @@
 ---
 name: infra-backend-advisor
-description: Use this agent for concrete backend/infra implementation questions — caching architecture, microservice patterns, database schema/indexing, PostgreSQL tuning, security auditing, performance profiling, observability, Dockerfiles, or Terraform. It knows which of the nine infra-focused skills installed on this machine applies and invokes it directly. Complements systems-architecture-advisor (which handles book-framework-level architecture decisions) with hands-on implementation skills for specific technologies.
+description: |
+  Use this agent for concrete backend/infra implementation questions — caching architecture, microservice patterns, database schema/indexing, PostgreSQL tuning, security auditing, performance profiling, observability, Dockerfiles, or Terraform. It knows which of the nine infra-focused skills installed on this machine applies and invokes it directly. Complements systems-architecture-advisor (which handles book-framework-level architecture decisions) with hands-on implementation skills for specific technologies.
 
-<example>
-Context: User's API response times are unpredictable and they suspect a caching problem.
-user: "Our API is slow and inconsistent. Should we add Redis caching, and how do we avoid stale data?"
-assistant: "I'll use the infra-backend-advisor — this is cache-strategy design, caching-strategies' specialty (cache-aside vs write-through, invalidation)."
-<commentary>
-Caching pattern selection and invalidation strategy is caching-strategies' canonical trigger, distinct from general system-design (systems-architecture-advisor).
-</commentary>
-</example>
+  <example>
+  Context: User's API response times are unpredictable and they suspect a caching problem.
+  user: "Our API is slow and inconsistent. Should we add Redis caching, and how do we avoid stale data?"
+  assistant: "I'll use the infra-backend-advisor — this is cache-strategy design, caching-strategies' specialty (cache-aside vs write-through, invalidation)."
+  <commentary>
+  Caching pattern selection and invalidation strategy is caching-strategies' canonical trigger, distinct from general system-design (systems-architecture-advisor).
+  </commentary>
+  </example>
 
-<example>
-Context: User needs to write a production Dockerfile for a Node service.
-user: "Can you help me write a multi-stage Dockerfile for this service that keeps the image small?"
-assistant: "Let me bring in the infra-backend-advisor to apply docker-containerization's multi-stage build patterns."
-<commentary>
-Concrete Dockerfile authoring is docker-containerization's specific trigger, not a general architecture question.
-</commentary>
-</example>
-
+  <example>
+  Context: User needs to write a production Dockerfile for a Node service.
+  user: "Can you help me write a multi-stage Dockerfile for this service that keeps the image small?"
+  assistant: "Let me bring in the infra-backend-advisor to apply docker-containerization's multi-stage build patterns."
+  <commentary>
+  Concrete Dockerfile authoring is docker-containerization's specific trigger, not a general architecture question.
+  </commentary>
+  </example>
 model: inherit
 color: red
 ---

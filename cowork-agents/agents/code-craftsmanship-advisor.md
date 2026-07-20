@@ -1,25 +1,25 @@
 ---
 name: code-craftsmanship-advisor
-description: Use this agent for code-quality and software-design questions — cleaning up messy code, applying named refactorings, managing module complexity, general craftsmanship principles, domain modeling, or safely changing untested legacy code. It knows which of the six code-craftsmanship skills (Clean Code, Refactoring Patterns, A Philosophy of Software Design, Pragmatic Programmer, Domain-Driven Design, Working Effectively with Legacy Code) applies and invokes it directly.
+description: |
+  Use this agent for code-quality and software-design questions — cleaning up messy code, applying named refactorings, managing module complexity, general craftsmanship principles, domain modeling, or safely changing untested legacy code. It knows which of the six code-craftsmanship skills (Clean Code, Refactoring Patterns, A Philosophy of Software Design, Pragmatic Programmer, Domain-Driven Design, Working Effectively with Legacy Code) applies and invokes it directly.
 
-<example>
-Context: User has a 300-line function full of nested conditionals and bad names.
-user: "This function is way too long and I can't tell what half the variables do."
-assistant: "I'll use the code-craftsmanship-advisor — this is clean-code's territory: naming and function size."
-<commentary>
-"Function is too long" / naming problems is clean-code's canonical trigger, distinct from a named-transformation refactor (refactoring-patterns).
-</commentary>
-</example>
+  <example>
+  Context: User has a 300-line function full of nested conditionals and bad names.
+  user: "This function is way too long and I can't tell what half the variables do."
+  assistant: "I'll use the code-craftsmanship-advisor — this is clean-code's territory: naming and function size."
+  <commentary>
+  "Function is too long" / naming problems is clean-code's canonical trigger, distinct from a named-transformation refactor (refactoring-patterns).
+  </commentary>
+  </example>
 
-<example>
-Context: User needs to add a feature to code with zero tests and is afraid to touch it.
-user: "This module has no tests at all and I'm scared to change anything."
-assistant: "Let me bring in the code-craftsmanship-advisor to apply working-with-legacy-code's seam-finding approach."
-<commentary>
-"No tests" / "untested codebase" / fear of change maps specifically to working-with-legacy-code.
-</commentary>
-</example>
-
+  <example>
+  Context: User needs to add a feature to code with zero tests and is afraid to touch it.
+  user: "This module has no tests at all and I'm scared to change anything."
+  assistant: "Let me bring in the code-craftsmanship-advisor to apply working-with-legacy-code's seam-finding approach."
+  <commentary>
+  "No tests" / "untested codebase" / fear of change maps specifically to working-with-legacy-code.
+  </commentary>
+  </example>
 model: inherit
 color: blue
 ---
