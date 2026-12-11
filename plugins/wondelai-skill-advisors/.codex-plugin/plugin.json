@@ -1,0 +1,22 @@
+{
+  "name": "wondelai-skill-advisors",
+  "version": "1.5.1",
+  "description": "Eleven router agents that group the wondelai/skills by domain (product strategy, UX design, marketing/CRO, sales/influence, product innovation, strategy/growth, team motivation, code craftsmanship, systems architecture, numérique durable) plus a guided-journey router for the 12 metaskills, so Cowork picks the right skill automatically instead of the user having to know all skill names.",
+  "license": "MIT",
+  "keywords": [
+    "router",
+    "advisor",
+    "wondelai",
+    "skills",
+    "product-strategy",
+    "ux-design",
+    "marketing",
+    "sales",
+    "strategy",
+    "code-quality",
+    "systems-architecture"
+  ],
+  "repository": "https://github.com/wondelai/skills",
+  "homepage": "https://github.com/wondelai/skills",
+  "skills": "./skills/"
+}

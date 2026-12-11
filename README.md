@@ -21,6 +21,7 @@
 /plugin install code-craftsmanship@wondelai-skills    # Clean Code, Refactoring Patterns, Software Design Philosophy, Pragmatic Programmer, DDD
 /plugin install systems-architecture@wondelai-skills  # DDIA, System Design, Clean Architecture, Release It!, High Performance Browser Networking
 /plugin install metaskills@wondelai-skills            # 12 guided journeys: create/improve/grow a business, website, or app + code quality, tech debt, architecture
+/plugin install numerique-durable@wondelai-skills    # Numérique durable : hébergement vert, analytics éco, Loi 25 QC, greenwashing, sobriété IA, GEO, initiatives locales
 ```
 
 ### Via skills.sh
@@ -171,6 +172,7 @@ Codex adopted the same open `SKILL.md` standard, so every skill here works in Co
 | [improve-code-quality](https://skills.wondel.ai/skills/improve-code-quality/) | Guided journey: vibe-coded prototype → production-ready code | Orchestrates 9 skills, from working-with-legacy-code to ddia-systems |
 | [remove-technical-debt](https://skills.wondel.ai/skills/remove-technical-debt/) | Guided journey: pay down debt in place without stopping shipping | Orchestrates 8 skills, from working-with-legacy-code to domain-driven-design |
 | [design-code-architecture](https://skills.wondel.ai/skills/design-code-architecture/) | Guided journey: deliberate architecture for a new system | Orchestrates 8 skills, from clean-architecture to 37signals-way |
+| [numerique-durable](numerique-durable/) | Numérique durable et écoconception : suggère ou audite un projet contre 9 axes (hébergement vert, analytics, Loi 25, greenwashing, sobriété IA, GEO). Initiatives locales QC : Cyberimpact, Dialog Insight, GreenPT, FridaPT, parle.ca, canner.ca. Modes : [SUGGÉRER] ou [AUDITER] | GreenIT v5, RGESN 2024, W3C WSG, Masse Critique, ÉEQ, Loi 25 Québec |
 
 > **Looking for real-world scenarios?** See [EXAMPLES.md](EXAMPLES.md) for 92 copy-pasteable prompts organized by persona (founders, PMs, marketers, designers, sales, copywriters, solopreneurs) — including one for each guided journey.
 

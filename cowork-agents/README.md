@@ -1,6 +1,6 @@
 # wondelai-skill-advisors
 
-A Claude Cowork / Claude Code plugin with 15 router agents: 10 that group the 62 [wondelai/skills](https://github.com/wondelai/skills) book-based skills by domain, plus five more for separately-installed skill clusters (ADHD/neurodivergent, infra/backend, testing, interview prep, design craft), so Claude picks the right skill automatically instead of the user having to know every skill name.
+A Claude Cowork / Claude Code plugin with 16 router agents: 11 that group the wondelai/skills by domain (including numérique durable / écoconception), plus five more for separately-installed skill clusters (ADHD/neurodivergent, infra/backend, testing, interview prep, design craft), so Claude picks the right skill automatically instead of the user having to know every skill name.
 
 ## Why
 
@@ -25,6 +25,7 @@ A Claude Cowork / Claude Code plugin with 15 router agents: 10 that group the 62
 | `testing-advisor` | Unit/component tests, E2E tests, test strategy, live local-app verification | vitest-testing-patterns, playwright-e2e-tester, test-automation-expert, webapp-testing |
 | `interview-prep-advisor` | Senior/staff technical interview prep — coding, ML design, behavioral, hiring-manager, presentation, Anthropic-specific | senior-coding-interview, ml-system-design-interview, values-behavioral-interview, hiring-manager-deep-dive, tech-presentation-interview, anthropic-technical-deep-dive |
 | `design-craft-advisor` | Design-system tokens, dark-mode theming, typeface selection, WCAG/contrast auditing | design-system-creator, dark-mode-design-expert, typography-expert, color-contrast-auditor, design-accessibility-auditor |
+| `numerique-durable-advisor` | Numérique durable, écoconception, Loi 25 QC, greenwashing, analytics éco, sobriété IA, GEO, initiatives locales (parle.ca, Cyberimpact, GreenPT, FridaPT…) | numerique-durable |
 
 Every skill from the 62-skill catalog is covered by exactly one advisor (`design-everyday-things` is shared between `ux-design-advisor` and `product-innovation-advisor` since it's genuinely relevant to both a UI problem and a product-validation problem — each agent's file notes the overlap and when to defer to the other). The last five agents are different from the first 10: they route skills from a separate, non-wondelai skill pack installed globally at `~/.agents/skills/` (~203 skills total) rather than this repo's catalog. `infra-backend-advisor` and `design-craft-advisor` explicitly note their overlap with `systems-architecture-advisor` and `ux-design-advisor` respectively — see each agent's own Boundaries section for which to use when.
 
@@ -83,6 +84,7 @@ cowork-agents/
 │   ├── infra-backend-advisor.md
 │   ├── testing-advisor.md
 │   ├── interview-prep-advisor.md
-│   └── design-craft-advisor.md
+│   ├── design-craft-advisor.md
+│   └── numerique-durable-advisor.md
 └── README.md
 ```

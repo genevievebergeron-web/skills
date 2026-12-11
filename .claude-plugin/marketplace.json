@@ -408,6 +408,75 @@
         "./remove-technical-debt",
         "./design-code-architecture"
       ]
+    },
+    {
+      "name": "wondelai-skill-advisors",
+      "description": "Eleven router agents that group the wondelai/skills by domain (product strategy, UX design, marketing/CRO, sales/influence, product innovation, strategy/growth, team motivation, code craftsmanship, systems architecture, numérique durable) plus a guided-journey router for the 12 metaskills, so Cowork picks the right skill automatically instead of the user having to know all skill names.",
+      "version": "1.5.1",
+      "author": {
+        "name": "Wondel.ai",
+        "url": "https://wondel.ai"
+      },
+      "homepage": "https://github.com/wondelai/skills",
+      "repository": "https://github.com/wondelai/skills",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "router",
+        "advisor",
+        "wondelai",
+        "skills",
+        "product-strategy",
+        "ux-design",
+        "marketing",
+        "sales",
+        "strategy",
+        "code-quality",
+        "systems-architecture"
+      ],
+      "source": "./cowork-agents",
+      "strict": false
+    },
+    {
+      "name": "numerique-durable",
+      "description": "Expert en numérique durable, écoconception et communication responsable pour le contexte québécois. Couvre : hébergement vert (parle.ca, GreenGeeks, canner.ca, Infomaniak), analytics éco-responsables (Umami self-hosted, Cyberimpact, Dialog Insight, Courielleur, EcoSend), chatbots durables (GreenPT, FridaPT, Botpress), sobriété IA (sélection modèle, prompt caching, AFNOR 2314), GEO durable (llms.txt, schema.org, W3C WSG), Loi 25 Québec, anti-greenwashing (8 types Masse Critique, ISO 14021), WCAG accessibilité. Deux modes : [SUGGÉRER] recommandations concrètes, [AUDITER] rapport scoré 9 axes.",
+      "version": "1.5.1",
+      "author": {
+        "name": "Wondel.ai",
+        "url": "https://wondel.ai"
+      },
+      "homepage": "https://github.com/wondelai/skills",
+      "repository": "https://github.com/wondelai/skills",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "ecodesign",
+        "numerique-durable",
+        "sobriete-numerique",
+        "hebergement-vert",
+        "loi-25",
+        "greenwashing",
+        "analytics-eco",
+        "ga4-alternative",
+        "cyberimpact",
+        "ecosend",
+        "greenpt",
+        "fridapt",
+        "umami",
+        "llms-txt",
+        "w3c-wsg",
+        "rgesn",
+        "wcag",
+        "anti-greenwashing",
+        "masse-critique",
+        "iso-14021",
+        "afnor-2314"
+      ],
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./numerique-durable"
+      ]
     }
   ]
 }

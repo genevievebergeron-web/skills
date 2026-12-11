@@ -1,7 +1,7 @@
 {
   "name": "wondelai-skill-advisors",
-  "version": "0.1.0",
-  "description": "Ten router agents that group the 62 wondelai/skills book-based skills by domain (product strategy, UX design, marketing/CRO, sales/influence, product innovation, strategy/growth, team motivation, code craftsmanship, systems architecture) plus a guided-journey router for the 12 metaskills, so Cowork picks the right skill automatically instead of the user having to know all 62 names.",
+  "version": "0.2.0",
+  "description": "Sixteen router agents that group the wondelai/skills by domain (product strategy, UX design, marketing/CRO, sales/influence, product innovation, strategy/growth, team motivation, code craftsmanship, systems architecture, numérique durable, ADHD/neurodivergent, infra/backend, testing, interview prep, design craft) plus a guided-journey router for the 12 metaskills, so Cowork picks the right skill automatically instead of the user having to know all skill names.",
   "author": {
     "name": "Wondel.ai"
   },
@@ -19,6 +19,9 @@
     "sales",
     "strategy",
     "code-quality",
-    "systems-architecture"
+    "systems-architecture",
+    "numerique-durable",
+    "ecoconception",
+    "sobriete-numerique"
   ]
 }

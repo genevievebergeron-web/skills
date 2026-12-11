@@ -123,6 +123,30 @@
         "authentication": "ON_FIRST_USE"
       },
       "category": "productivity"
+    },
+    {
+      "name": "wondelai-skill-advisors",
+      "source": {
+        "source": "local",
+        "path": "./plugins/wondelai-skill-advisors"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_FIRST_USE"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "numerique-durable",
+      "source": {
+        "source": "local",
+        "path": "./plugins/numerique-durable"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_FIRST_USE"
+      },
+      "category": "productivity"
     }
   ]
 }
